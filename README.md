@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/header.png">
-  <img src="assets/header.gif" width="900" alt="A quiet campsite at dusk. A traveler reads by the fire while a horse stands nearby.">
+  <img src="assets/header.gif" width="720" alt="A quiet campsite at dusk. A traveler reads by the fire while a horse stands nearby.">
 </picture>
 
 **Anderson Tavares** · [LinkedIn](https://www.linkedin.com/in/andersonlimatavares/)
