@@ -1,79 +1,24 @@
-# Anderson Tavares
-
 <div align="center">
 
-**Software Engineering & Data Science student** · Rio de Janeiro, Brazil · [LinkedIn](https://www.linkedin.com/in/andersonlimatavares/)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header.png">
+  <img src="assets/header.gif" width="900" alt="A quiet campsite at dusk. A traveler reads by the fire while a horse stands nearby.">
+</picture>
 
-<img src="assets/header.svg" width="660" alt="Animated panels showing an Olist delivery comparison, a course-library interface, and a small-model benchmark.">
+**Anderson Tavares** · [LinkedIn](https://www.linkedin.com/in/andersonlimatavares/)
 
 </div>
 
-## About Me
+I like making my setup my own: tinkering with Linux, running services at home, and trying open-source tools.
 
-I’m studying Software Engineering and Data Science in Rio de Janeiro. I’m interested in how applications, data, and infrastructure fit together, and I work on projects in each of those areas. Outside coursework, I spend time with Linux, self-hosting, and automation.
+<p><strong>Languages</strong><br>
+<img src="https://img.shields.io/badge/Rust-282828?logo=rust&logoColor=CE6B4B" alt="Rust"> <img src="https://img.shields.io/badge/Python-282828?logo=python&logoColor=E2C45C" alt="Python"> <img src="https://img.shields.io/badge/Bash-282828?logo=gnubash&logoColor=9BBF88" alt="Bash"> <img src="https://img.shields.io/badge/TypeScript-282828?logo=typescript&logoColor=78A9C8" alt="TypeScript"></p>
 
-## Current Focus
+<p><strong>Linux &amp; Editing</strong><br>
+<img src="https://img.shields.io/badge/Fedora-282828?logo=fedora&logoColor=8CB4D9" alt="Fedora"> <img src="https://img.shields.io/badge/Linux-282828?logo=linux&logoColor=D8C797" alt="Linux"> <img src="https://img.shields.io/badge/Neovim-282828?logo=neovim&logoColor=9BBF88" alt="Neovim"> <img src="https://img.shields.io/badge/Git-282828?logo=git&logoColor=D7C295" alt="Git"></p>
 
-Building backend fundamentals, improving my understanding of statistics and machine learning, and learning how to test and maintain software beyond the first working version.
+<p><strong>Homelab &amp; Containers</strong><br>
+<img src="https://img.shields.io/badge/Proxmox-282828?logo=proxmox&logoColor=E58A45" alt="Proxmox"> <img src="https://img.shields.io/badge/Docker-282828?logo=docker&logoColor=75BDD0" alt="Docker"> <img src="https://img.shields.io/badge/Podman-282828?logo=podman&logoColor=C56552" alt="Podman"></p>
 
-## Tech Stack
-
-*Tools used in my public projects and configurations.*
-
-<table>
-  <tbody>
-    <tr>
-      <td width="170"><b>Languages</b></td>
-      <td>
-        <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-        <img src="https://img.shields.io/badge/Rust-24292f?logo=rust&logoColor=white" alt="Rust">
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
-        <img src="https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white" alt="SQL">
-        <img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white" alt="Bash">
-      </td>
-    </tr>
-    <tr>
-      <td><b>Tools & Environments</b></td>
-      <td>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
-        <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
-        <img src="https://img.shields.io/badge/Linux-24292f?logo=linux&logoColor=white" alt="Linux">
-        <img src="https://img.shields.io/badge/dbt-FF694B?logo=dbt&logoColor=white" alt="dbt">
-        <img src="https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=white" alt="Tauri">
-        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions">
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-## Currently Studying
-
-AWS · Applied Statistics · Machine Learning · Backend Engineering
-
-## Featured Projects
-
-### 01 / [Applied Data Science](https://github.com/AndersonTavares0/applied-data-science)
-
-Three reproducible studies using the Olist e-commerce dataset: delivery performance, late-delivery risk prediction, and customer complaints. The site includes the results, code, and limitations. The prediction study concludes that the model should **not** be deployed as an unmonitored operational queue.
-
-**Stack:** Python · SQL · PostgreSQL · dbt
-
-[Repository](https://github.com/AndersonTavares0/applied-data-science) · [Published studies](https://AndersonTavares0.github.io/applied-data-science/)
-
-### 02 / [LearnVault](https://github.com/AndersonTavares0/LearnVault)
-
-A self-hosted course library with a browser interface and offline desktop application. It indexes existing course directories, tracks study progress, and manages flashcards without altering source files.
-
-**Stack:** Rust · Tauri · Svelte · SQLite
-
-[Repository](https://github.com/AndersonTavares0/LearnVault)
-
-### 03 / [LLM Research Bench](https://github.com/AndersonTavares0/llm-research-bench)
-
-Empirical inference benchmarks for small language models on a consumer GPU with 4 GB of VRAM (GTX 1050 Ti). The repository analyzes throughput, memory allocation, and quantization trade-offs, with documented measurement limitations.
-
-**Stack:** Python · llama.cpp · NVIDIA NVML
-
-[Repository](https://github.com/AndersonTavares0/llm-research-bench) · [Technical report](https://github.com/AndersonTavares0/llm-research-bench/blob/main/reports/en-US/report_en-US.pdf)
-
-<sub>Other public projects: [Homelab Portfolio](https://github.com/AndersonTavares0/homelab-portfolio) · [Cross-Platform Dotfiles](https://github.com/AndersonTavares0/dotfiles) · [FGTS Simulator](https://github.com/AndersonTavares0/fgts-simulator)</sub>
+<p><strong>Automation &amp; Cloud</strong><br>
+<img src="https://img.shields.io/badge/Ansible-282828?logo=ansible&logoColor=9E4A42" alt="Ansible"> <img src="https://img.shields.io/badge/AWS-282828?logo=amazonwebservices&logoColor=D8A84C" alt="AWS"></p>
