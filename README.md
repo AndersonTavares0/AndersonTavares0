@@ -15,7 +15,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1e1e1e?style=flat-square&labelColor=1e1e1e)](https://www.linkedin.com/in/andersonlimatavares/)
 [![Portfolio](https://img.shields.io/badge/Homelab%20Portfolio-1e1e1e?style=flat-square&logo=proxmox&logoColor=E58A45)](https://github.com/AndersonTavares0/homelab-portfolio)
-[![Email](https://img.shields.io/badge/Email-1e1e1e?style=flat-square&logo=minutemailer&logoColor=D8C797)](mailto:anderson.g.tavares@hotmail.com)
+[![Email](https://img.shields.io/badge/Email-1e1e1e?style=flat-square&logo=minutemailer&logoColor=D8C797)](mailto:anderson.g.tavares@gmail.com)
 
 </div>
 
