@@ -11,8 +11,6 @@
 
 **Infrastructure · Networks · Automation · Observability**
 
-Rio de Janeiro, Brazil · Software Engineering & Data Science undergrad
-
 <br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1e1e1e?style=flat-square&labelColor=1e1e1e)](https://www.linkedin.com/in/andersonlimatavares/)
@@ -23,10 +21,6 @@ Rio de Janeiro, Brazil · Software Engineering & Data Science undergrad
 
 ---
 
-### Focus
-
-Hands-on work centered on **Linux systems, virtualization, containerization, network fundamentals, automation, and observability**. I document decisions, failure modes, and known limits alongside every project.
-
 ### Selected Work
 
 | Project | Summary | Stack |
@@ -35,13 +29,6 @@ Hands-on work centered on **Linux systems, virtualization, containerization, net
 | [**desafio-performance-t4h**](https://github.com/AndersonTavares0/desafio-performance-t4h) | Load-testing and bottleneck analysis on synthetic data: `3.62 → 29.02 req/s`, p95 `17.9s → 4.4s` (baseline → final), API CPU `20.9% → 3.1%` after SQL pushdown, plus Docker DNS (`EAI_AGAIN`) troubleshooting. | `Docker` `PostgreSQL` `Node.js` `k6` |
 | [**github-to-codeberg**](https://github.com/AndersonTavares0/github-to-codeberg) | Bash CLI (`set -euo pipefail`) for repository mirroring via `git clone --mirror`, REST API provisioning, privacy sync, batch resilience, and `--dry-run` mode. | `Bash` `Git` `REST API` |
 | [**llm-research-bench**](https://github.com/AndersonTavares0/llm-research-bench) | Reproducible benchmarking suite measuring latency, memory, and throughput of small language models on a 4 GB VRAM GPU, with automated tests and bilingual reports. | `Python` `pytest` `GitHub Actions` |
-
-### Training & Education
-
-- **B.Sc. Software Engineering** & **A.S. Data Science** — UNINTER *(in progress)*
-- **AWS re/Start Graduate** — Amazon Web Services *(training program, 2026)*
-- **Google Cybersecurity Professional Certificate** — Coursera *(2026)*
-- **Cisco Networking Academy** — Network Technician Career Path & Junior Cybersecurity Analyst Career Path *(2026)*
 
 ### Technical Stack
 
