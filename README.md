@@ -25,10 +25,11 @@
 
 | Project | Summary | Stack |
 | --- | --- | --- |
-| [**homelab-portfolio**](https://github.com/AndersonTavares0/homelab-portfolio) | Five engineering case studies covering review-bounded automation, telemetry freshness & heartbeat monitoring, and credential-isolating alert relays. | `Proxmox VE` `Linux` `Podman` `Ansible` `Grafana` `Loki` |
-| [**desafio-performance-t4h**](https://github.com/AndersonTavares0/desafio-performance-t4h) | Load-testing and bottleneck analysis on synthetic data: `3.62 → 29.02 req/s`, p95 `17.9s → 4.4s` (baseline → final), API CPU `20.9% → 3.1%` after SQL pushdown, plus Docker DNS (`EAI_AGAIN`) troubleshooting. | `Docker` `PostgreSQL` `Node.js` `k6` |
-| [**github-to-codeberg**](https://github.com/AndersonTavares0/github-to-codeberg) | Bash CLI (`set -euo pipefail`) for repository mirroring via `git clone --mirror`, REST API provisioning, privacy sync, batch resilience, and `--dry-run` mode. | `Bash` `Git` `REST API` |
-| [**llm-research-bench**](https://github.com/AndersonTavares0/llm-research-bench) | Reproducible benchmarking suite measuring latency, memory, and throughput of small language models on a 4 GB VRAM GPU, with automated tests and bilingual reports. | `Python` `pytest` `GitHub Actions` |
+| [**Homelab Portfolio**](https://github.com/AndersonTavares0/homelab-portfolio) | Five infrastructure case studies. Start with [how the lab detects stale telemetry and missed heartbeats](https://github.com/AndersonTavares0/homelab-portfolio/blob/main/docs/projects/observability.md). | `Proxmox VE` `Linux` `Ansible` `Grafana` |
+| [**GitHub to Codeberg**](https://github.com/AndersonTavares0/github-to-codeberg) | Bash tool for migrating Git repositories in batches, preserving branches, tags, and repository visibility. | `Bash` `Git` `REST API` |
+| [**Applied Data Science**](https://github.com/AndersonTavares0/applied-data-science) | Reproducible studies with tested data models and published results. | `dbt` `PostgreSQL` `Python` |
+| [**LLM Research Bench**](https://github.com/AndersonTavares0/llm-research-bench) | Measures inference latency, throughput, and memory use on a GPU with 4 GB of VRAM. | `Python` `pytest` `GitHub Actions` |
+| [**T4H Performance Challenge**](https://github.com/AndersonTavares0/desafio-performance-t4h) | PostgreSQL bottleneck analysis and k6 load testing on a synthetic dataset, with baseline and final measurements. | `Docker` `PostgreSQL` `Node.js` `k6` |
 
 ### Technical Stack
 
