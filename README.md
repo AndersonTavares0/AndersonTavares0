@@ -5,11 +5,11 @@
   <img src="assets/header.gif" width="720" alt="A quiet campsite at dusk. A traveler reads by the fire while a horse stands nearby.">
 </picture>
 
-**Anderson Tavares** · Infrastructure & Networks Intern @ Equinix · [LinkedIn](https://www.linkedin.com/in/andersonlimatavares/)
+**Anderson Tavares** · Infrastructure & Networks · [LinkedIn](https://www.linkedin.com/in/andersonlimatavares/)
 
 </div>
 
-Software Engineering & Data Science undergrad focused on **infrastructure, networks, automation, observability, and applied reliability**. Currently working on the Implementation team at **Equinix** (data center infrastructure, networking, and Windows/Linux servers).
+Software Engineering & Data Science undergrad focused on **infrastructure, networks, automation, observability, and applied reliability**. Documenting practical experiments with Linux, virtualization, containers, and monitoring.
 
 ### Featured Projects
 
